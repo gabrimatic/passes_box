@@ -1,3 +1,4 @@
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 import '../../../core/services/password_generator_service.dart';
 import '../../../core/utils/passphrase.dart';

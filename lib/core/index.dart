@@ -1,6 +1,7 @@
 export 'dart:async';
 export 'dart:math';
 
+// ignore: deprecated_member_use
 export 'package:flutter/material.dart';
 export 'package:get/get.dart' hide Transition;
 export 'package:passes_box/core/navigation/navigation.dart';
